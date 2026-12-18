@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MORAD — Statistiques</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="game-container" class="game-container">
+    <header class="app-header">
+      <div class="brand-dots">
+        <span class="dot yellow"></span>
+        <h1>MORAD</h1>
+        <span class="dot pink"></span>
+      </div>
+      <p class="subtitle">Unité 6 : Le diagramme en boîte (Niveau A2)</p>
+    </header>
+
+    <section id="quiz-screen" class="card quiz-screen hidden">
+      <div class="hud">
+        <span id="question-counter">Question 1 / 40</span>
+        <span id="timer-display">02:00</span>
+        <span id="score-display">Score : 0</span>
+      </div>
+
+      <div id="q-type" class="q-type-badge">CHOISIS</div>
+      <h2 id="question-text" class="question-text"></h2>
+      <pre id="visual-aid" class="visual-aid hidden"></pre>
+
+      <div id="options-container" class="options-container"></div>
+
+      <div id="input-container" class="input-container hidden">
+        <input id="complete-input" type="text" placeholder="Écris ta réponse..." autocomplete="off" />
+        <button id="submit-complete-btn" type="button" class="primary-btn">Valider</button>
+      </div>
+
+      <div class="actions-row">
+        <button id="support-btn" type="button" class="secondary-btn">Support</button>
+        <button id="mmark-btn" type="button" class="secondary-btn">Conseil M.MARK</button>
+        <button id="open-scratchpad-btn" type="button" class="accent-btn">✍️ Feuille de calcul</button>
+      </div>
+
+      <div id="help-box" class="help-box hidden"></div>
+    </section>
+
+    <section id="end-screen" class="card end-screen hidden">
+      <h2>Fin du quiz</h2>
+      <p id="final-score-text"></p>
+      <button id="restart-btn" type="button" class="primary-btn">Recommencer</button>
+    </section>
+  </main>
+
+  <div id="feedback-overlay" class="feedback-overlay hidden">
+    <div class="feedback-content card">
+      <div id="team-badge" class="team-badge"></div>
+      <h2 id="feedback-title"></h2>
+      <div id="feedback-explanation" class="feedback-explanation"></div>
+      <button id="next-btn" type="button" class="primary-btn">Question suivante</button>
+    </div>
+  </div>
+
+  <div id="scratchpad-modal" class="scratchpad-modal hidden">
+    <div class="scratchpad-card">
+      <div class="scratchpad-toolbar">
+        <button type="button" class="pen-color active" data-color="#1e293b">Noir</button>
+        <button type="button" class="pen-color" data-color="#dc2626">Rouge</button>
+        <button type="button" class="pen-color" data-color="#2563eb">Bleu</button>
+        <button id="eraser-btn" type="button">Gomme</button>
+        <button id="clear-pad-btn" type="button">Effacer</button>
+        <button id="close-pad-btn" type="button">Fermer</button>
+      </div>
+      <canvas id="scratchpad-canvas"></canvas>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
